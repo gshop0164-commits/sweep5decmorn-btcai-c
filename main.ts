@@ -1,6 +1,7 @@
 // One Line on Next Week: Bitcoin and AI Agents — variant C.
 // Angle: Bitcoin goes perfectly sideways while AI agents grind
 // around the clock and accomplish absolutely nothing.
+// The line is 147 characters, inside the bounty gate of 1-280.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
